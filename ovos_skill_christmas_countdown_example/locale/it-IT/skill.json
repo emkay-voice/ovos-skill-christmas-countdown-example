@@ -1,0 +1,7 @@
+{
+  "name": "Days until Christmas Eve",
+  "description": "Counts the days until Christmas Eve. And on the day itself, at eight in the morning, it says Merry Christmas by itself.",
+  "examples": [
+    "quanti giorni mancano alla vigilia di natale"
+  ]
+}
