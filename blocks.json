@@ -25,14 +25,14 @@
    "blocks": [
     {
      "type": "emkay_when_said",
-     "id": "~%MoQKJTbORIbL+v0Pdf",
+     "id": "k94,w[lrPQ=wLw}qQ)I}",
      "x": 30,
      "y": 30,
      "inputs": {
       "SENTENCES": {
        "block": {
         "type": "emkay_sentence",
-        "id": "!Sh.4]+8tpu.|-0M|SuB",
+        "id": "qw}.[}C^`fNbq16Csy`t",
         "data": "{\"da-DK\": \"hvor mange dage er der til jul\", \"en-US\": \"how many days until christmas eve\", \"de-DE\": \"wie viele tage bis heiligabend\", \"nl-NL\": \"hoeveel dagen tot kerstavond\", \"fr-FR\": \"combien de jours avant le réveillon de noël\", \"es-ES\": \"cuántos días faltan para nochebuena\", \"it-IT\": \"quanti giorni mancano alla vigilia di natale\", \"pt-BR\": \"quantos dias faltam para a véspera de natal\", \"pt-PT\": \"quantos dias faltam para a véspera de natal\", \"ca-ES\": \"quants dies falten per a la nit de nadal\", \"gl-ES\": \"cantos días faltan para a noite de nadal\", \"eu-ES\": \"zenbat egun falta dira gabonetarako\"}",
         "fields": {
          "TEXT": "hello"
@@ -40,7 +40,7 @@
         "next": {
          "block": {
           "type": "emkay_sentence",
-          "id": "Ds,h8nwxujNNSqg]$vK9",
+          "id": "Hx(I+xQWT4Jg.ww.lYuv",
           "data": "{\"da-DK\": \"hvornår er det jul\", \"en-US\": \"when is christmas eve\", \"de-DE\": \"wann ist heiligabend\", \"nl-NL\": \"wanneer is het kerstavond\", \"fr-FR\": \"quand est le réveillon de noël\", \"es-ES\": \"cuándo es nochebuena\", \"it-IT\": \"quando è la vigilia di natale\", \"pt-BR\": \"quando é a véspera de natal\", \"pt-PT\": \"quando é a véspera de natal\", \"ca-ES\": \"quan és la nit de nadal\", \"gl-ES\": \"cando é a noite de nadal\", \"eu-ES\": \"noiz da gabon gaua\"}",
           "fields": {
            "TEXT": "hello"
@@ -48,7 +48,7 @@
           "next": {
            "block": {
             "type": "emkay_sentence",
-            "id": "*.If@XGjrZLNChh21^ln",
+            "id": "4h}^ETu6NhtP$X5kO%1*",
             "data": "{\"da-DK\": \"hvor længe er der til juleaften\", \"en-US\": \"how long until christmas eve\", \"de-DE\": \"wie lange noch bis heiligabend\", \"nl-NL\": \"hoe lang nog tot kerstavond\", \"fr-FR\": \"combien de temps avant le réveillon de noël\", \"es-ES\": \"cuánto falta para nochebuena\", \"it-IT\": \"quanto manca alla vigilia di natale\", \"pt-BR\": \"quanto falta para a véspera de natal\", \"pt-PT\": \"quanto falta para a véspera de natal\", \"ca-ES\": \"quant falta per a la nit de nadal\", \"gl-ES\": \"canto falta para a noite de nadal\", \"eu-ES\": \"zenbat falta da gabonetarako\"}",
             "fields": {
              "TEXT": "hello"
@@ -62,7 +62,7 @@
       "DO": {
        "block": {
         "type": "variables_set",
-        "id": "QjM]XZYm8YFFS*z}+(,[",
+        "id": "Yv7RCglK|)bF*`RKgxau",
         "fields": {
          "VAR": {
           "id": "v_days"
@@ -72,12 +72,12 @@
          "VALUE": {
           "block": {
            "type": "emkay_days_until",
-           "id": "i,aiW~x(wPdfhi9g}H3y",
+           "id": "RE2qQDT/s?+Zeh1h6pji",
            "inputs": {
             "DAY": {
              "shadow": {
               "type": "math_number",
-              "id": "qWyrr)jY0gL(s*0-AQmJ",
+              "id": "gb_.p0{$RkZfXptBa|_4",
               "fields": {
                "NUM": 24
               }
@@ -86,7 +86,7 @@
             "MONTH": {
              "shadow": {
               "type": "math_number",
-              "id": "+j/a]43}^_0`Oxa@XT99",
+              "id": "hRFSE78SBbhjhi:;#6]p",
               "fields": {
                "NUM": 12
               }
@@ -99,7 +99,7 @@
         "next": {
          "block": {
           "type": "controls_if",
-          "id": "jRTHa7PZcSV(knef_a8h",
+          "id": "[Ao7yn6LJ5h(T(x;)N,u",
           "extraState": {
            "hasElse": true
           },
@@ -107,7 +107,7 @@
            "IF0": {
             "block": {
              "type": "logic_compare",
-             "id": "!RRs)kUoZ`rQPjs~,F_-",
+             "id": "GeoQ!5e?8P=jhkthN+Od",
              "fields": {
               "OP": "EQ"
              },
@@ -115,7 +115,7 @@
               "A": {
                "block": {
                 "type": "variables_get",
-                "id": "Nfi]i_l2Lrl/YS^zCmox",
+                "id": "ujY$jqX::w)%CD,0PcQm",
                 "fields": {
                  "VAR": {
                   "id": "v_days"
@@ -126,7 +126,7 @@
               "B": {
                "block": {
                 "type": "math_number",
-                "id": "8k{BW8z%g3Hv$S|0bDLP",
+                "id": "tt`5p,%]lG9cIMGK(9r:",
                 "fields": {
                  "NUM": 0
                 }
@@ -138,7 +138,7 @@
            "DO0": {
             "block": {
              "type": "emkay_say",
-             "id": "Gzt{{akS=$_(ZaWOAAnW",
+             "id": "xXZbhRwi#Px,Jrvpz2yd",
              "data": "{\"da-DK\": \"Det er juleaften i dag! Glædelig jul!\", \"en-US\": \"It's Christmas Eve today! Merry Christmas!\", \"de-DE\": \"Heute ist Heiligabend! Frohe Weihnachten!\", \"nl-NL\": \"Het is vandaag kerstavond! Vrolijk kerstfeest!\", \"fr-FR\": \"C'est le réveillon de Noël aujourd'hui ! Joyeux Noël !\", \"es-ES\": \"¡Hoy es Nochebuena! ¡Feliz Navidad!\", \"it-IT\": \"Oggi è la vigilia di Natale! Buon Natale!\", \"pt-BR\": \"Hoje é véspera de Natal! Feliz Natal!\", \"pt-PT\": \"Hoje é véspera de Natal! Feliz Natal!\", \"ca-ES\": \"Avui és la nit de Nadal! Bon Nadal!\", \"gl-ES\": \"Hoxe é a noite de Nadal! Bo Nadal!\", \"eu-ES\": \"Gaur Gabon da! Eguberri on!\"}",
              "fields": {
               "TEXT": "Hello!"
@@ -148,7 +148,7 @@
            "ELSE": {
             "block": {
              "type": "emkay_say",
-             "id": "+4O@}GN`Ienhw2nZO]Lz",
+             "id": "M9OO}CqQOzg|(?Bl,[J)",
              "data": "{\"da-DK\": \"Der er {days} dage til juleaften\", \"en-US\": \"There are {days} days until Christmas Eve\", \"de-DE\": \"Es sind noch {days} Tage bis Heiligabend\", \"nl-NL\": \"Het is nog {days} dagen tot kerstavond\", \"fr-FR\": \"Il reste {days} jours avant le réveillon de Noël\", \"es-ES\": \"Faltan {days} días para Nochebuena\", \"it-IT\": \"Mancano {days} giorni alla vigilia di Natale\", \"pt-BR\": \"Faltam {days} dias para a véspera de Natal\", \"pt-PT\": \"Faltam {days} dias para a véspera de Natal\", \"ca-ES\": \"Falten {days} dies per a la nit de Nadal\", \"gl-ES\": \"Faltan {days} días para a noite de Nadal\", \"eu-ES\": \"{days} egun falta dira Gabonetarako\"}",
              "fields": {
               "TEXT": "Hello!"
@@ -156,12 +156,12 @@
              "next": {
               "block": {
                "type": "emkay_show_text",
-               "id": "FZ~PkR3GwP1FyZcU1p7d",
+               "id": ":g=`}C{ctb_V^w4=*1(1",
                "inputs": {
                 "VALUE": {
                  "block": {
                   "type": "variables_get",
-                  "id": "U`Ohc0l^DD_q|,#p=xg~",
+                  "id": "4Hrkf_mqNNCn(FG6GPV[",
                   "fields": {
                    "VAR": {
                     "id": "v_days"
@@ -183,7 +183,7 @@
     },
     {
      "type": "emkay_on_date",
-     "id": "Rzq^:|:Wp[wqVgGcl#^G",
+     "id": "6Sd3$,@.`1O/[f%vH8+A",
      "x": 30,
      "y": 330,
      "fields": {
@@ -196,14 +196,14 @@
       "DO": {
        "block": {
         "type": "emkay_sound",
-        "id": "zCbfUg0FDr|0*Dr;ty-V",
+        "id": "WCk#80xTZ19mF,si}{2=",
         "fields": {
          "SOUND": "fanfare"
         },
         "next": {
          "block": {
           "type": "emkay_say",
-          "id": "wf!FC*xLZPU615`[^*4D",
+          "id": "toWXsiJPe[_Pj*6i7AiZ",
           "data": "{\"en-US\": \"Merry Christmas!\", \"da-DK\": \"Glædelig jul!\", \"de-DE\": \"Frohe Weihnachten!\", \"nl-NL\": \"Vrolijk kerstfeest!\", \"fr-FR\": \"Joyeux Noël !\", \"es-ES\": \"¡Feliz Navidad!\", \"it-IT\": \"Buon Natale!\", \"pt-BR\": \"Feliz Natal!\", \"pt-PT\": \"Feliz Natal!\", \"ca-ES\": \"Bon Nadal!\", \"gl-ES\": \"Bo Nadal!\", \"eu-ES\": \"Eguberri on!\"}",
           "fields": {
            "TEXT": "Merry Christmas!"
