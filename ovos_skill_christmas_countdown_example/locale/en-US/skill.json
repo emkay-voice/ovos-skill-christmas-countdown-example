@@ -3,5 +3,6 @@
   "description": "Counts the days until Christmas Eve. And on the day itself, at eight in the morning, it says Merry Christmas by itself.",
   "examples": [
     "how many days until christmas eve"
-  ]
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-christmas-countdown-example/main/icon.png"
 }
