@@ -129,6 +129,24 @@
              "data": "{\"da-DK\": \"Det er juleaften i dag! Glædelig jul!\", \"en-US\": \"It's Christmas Eve today! Merry Christmas!\", \"de-DE\": \"Heute ist Heiligabend! Frohe Weihnachten!\", \"nl-NL\": \"Het is vandaag kerstavond! Vrolijk kerstfeest!\", \"fr-FR\": \"C'est le réveillon de Noël aujourd'hui ! Joyeux Noël !\", \"es-ES\": \"¡Hoy es Nochebuena! ¡Feliz Navidad!\", \"it-IT\": \"Oggi è la vigilia di Natale! Buon Natale!\", \"pt-BR\": \"Hoje é véspera de Natal! Feliz Natal!\", \"pt-PT\": \"Hoje é véspera de Natal! Feliz Natal!\", \"ca-ES\": \"Avui és la nit de Nadal! Bon Nadal!\", \"gl-ES\": \"Hoxe é a noite de Nadal! Bo Nadal!\", \"eu-ES\": \"Gaur Gabon da! Eguberri on!\"}",
              "fields": {
               "TEXT": "Hello!"
+             },
+             "next": {
+              "block": {
+               "type": "emkay_face_expression",
+               "fields": {
+                "NAME": "loving"
+               },
+               "inputs": {
+                "SECS": {
+                 "shadow": {
+                  "type": "math_number",
+                  "fields": {
+                   "NUM": 3
+                  }
+                 }
+                }
+               }
+              }
              }
             }
            },
@@ -141,14 +159,22 @@
              },
              "next": {
               "block": {
-               "type": "emkay_show_text",
+               "type": "emkay_page",
                "inputs": {
-                "VALUE": {
+                "PARTS": {
                  "block": {
-                  "type": "variables_get",
+                  "type": "emkay_page_heading",
+                  "data": "{\"en-US\": \"Days until Christmas Eve 🎄\", \"da-DK\": \"Dage til juleaften 🎄\", \"de-DE\": \"Tage bis Heiligabend 🎄\", \"nl-NL\": \"Dagen tot kerstavond 🎄\", \"fr-FR\": \"Jours avant le réveillon 🎄\", \"es-ES\": \"Días hasta Nochebuena 🎄\", \"it-IT\": \"Giorni alla vigilia 🎄\", \"pt-BR\": \"Dias até o Natal 🎄\", \"pt-PT\": \"Dias até ao Natal 🎄\", \"ca-ES\": \"Dies per a Nadal 🎄\", \"gl-ES\": \"Días ata o Nadal 🎄\", \"eu-ES\": \"Gabonetarako egunak 🎄\"}",
                   "fields": {
-                   "VAR": {
-                    "id": "v_days"
+                   "TEXT": "Days until Christmas Eve 🎄"
+                  },
+                  "next": {
+                   "block": {
+                    "type": "emkay_page_big",
+                    "data": "{\"en-US\": \"{days}\", \"da-DK\": \"{days}\", \"de-DE\": \"{days}\", \"nl-NL\": \"{days}\", \"fr-FR\": \"{days}\", \"es-ES\": \"{days}\", \"it-IT\": \"{days}\", \"pt-BR\": \"{days}\", \"pt-PT\": \"{days}\", \"ca-ES\": \"{days}\", \"gl-ES\": \"{days}\", \"eu-ES\": \"{days}\"}",
+                    "fields": {
+                     "TEXT": "{days}"
+                    }
                    }
                   }
                  }
@@ -184,10 +210,28 @@
         },
         "next": {
          "block": {
-          "type": "emkay_say",
-          "data": "{\"en-US\": \"Merry Christmas!\", \"da-DK\": \"Glædelig jul!\", \"de-DE\": \"Frohe Weihnachten!\", \"nl-NL\": \"Vrolijk kerstfeest!\", \"fr-FR\": \"Joyeux Noël !\", \"es-ES\": \"¡Feliz Navidad!\", \"it-IT\": \"Buon Natale!\", \"pt-BR\": \"Feliz Natal!\", \"pt-PT\": \"Feliz Natal!\", \"ca-ES\": \"Bon Nadal!\", \"gl-ES\": \"Bo Nadal!\", \"eu-ES\": \"Eguberri on!\"}",
+          "type": "emkay_face_expression",
           "fields": {
-           "TEXT": "Merry Christmas!"
+           "NAME": "singing"
+          },
+          "inputs": {
+           "SECS": {
+            "shadow": {
+             "type": "math_number",
+             "fields": {
+              "NUM": 4
+             }
+            }
+           }
+          },
+          "next": {
+           "block": {
+            "type": "emkay_say",
+            "data": "{\"en-US\": \"Merry Christmas!\", \"da-DK\": \"Glædelig jul!\", \"de-DE\": \"Frohe Weihnachten!\", \"nl-NL\": \"Vrolijk kerstfeest!\", \"fr-FR\": \"Joyeux Noël !\", \"es-ES\": \"¡Feliz Navidad!\", \"it-IT\": \"Buon Natale!\", \"pt-BR\": \"Feliz Natal!\", \"pt-PT\": \"Feliz Natal!\", \"ca-ES\": \"Bon Nadal!\", \"gl-ES\": \"Bo Nadal!\", \"eu-ES\": \"Eguberri on!\"}",
+            "fields": {
+             "TEXT": "Merry Christmas!"
+            }
+           }
           }
          }
         }
