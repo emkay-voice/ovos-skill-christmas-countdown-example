@@ -26,4 +26,4 @@ Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-christmas-count
 packages = ["ovos_skill_christmas_countdown_example"]
 
 [tool.setuptools.package-data]
-ovos_skill_christmas_countdown_example = ["locale/**/*"]
+ovos_skill_christmas_countdown_example = ["locale/**/*", "media/*", "faces/*", "*.json"]
