@@ -1,0 +1,17 @@
+# The bus messages this skill sends and hears – made by Emkay Blocks from the skill's blocks,
+# read by the Emkay technical manual (emkay.ai/technical-manual).
+# Format: github.com/emkay-voice/design/blob/main/guide/bus.md
+
+emits:
+  "ovos.face.expression":
+    when: "an expression on Emkay's face for a moment – happy, laughing, a wink … (ovos.face.expression). Inside *Emkay does these expressions* it is one of the steps"
+  "ovos.midi.events":
+    when: "play a sound from the little library, and wait while it sounds – on Emkay's synth (ovos-phal-plugin-midi)"
+  "recognizer_loop:utterance":
+    when: "show a page made of blocks on the screen (ovos-page/1, as SYSTEM_page). A tap on one of its buttons is as if its words were said"
+
+listens:
+  "gui.interaction":
+    does: "show a page made of blocks on the screen (ovos-page/1, as SYSTEM_page). A tap on one of its buttons is as if its words were said"
+  "{skill.skill_id}.say":
+    does: "show a page made of blocks on the screen (ovos-page/1, as SYSTEM_page). A tap on one of its buttons is as if its words were said"
